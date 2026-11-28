@@ -1,0 +1,5 @@
+#ignore compiled C++ files
+*exe
+#ignore object files
+*.o
+*.out
